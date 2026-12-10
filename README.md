@@ -10,6 +10,8 @@ Plugin WordPress / WooCommerce de la famille Saito : remplace les listes déroul
 
 Réglages : **Saito → Vignettes** (menu commun des plugins Saito) et onglet **Saito Swatches** de chaque produit. Détails dans [readme.txt](readme.txt).
 
+📖 **Documentation et téléchargement : [lucas-troteseil.fr/saito/saito-swatches](https://lucas-troteseil.fr/saito/saito-swatches)**
+
 ## Développement
 
 ```
