@@ -155,8 +155,8 @@ final class Saito_Swatches_Terms {
 	public static function icons() {
 		return array(
 			'star-filled', 'star-empty', 'heart', 'awards', 'carrot', 'coffee', 'beer', 'food', 'palmtree', 'pets',
-			'sun', 'cloud', 'admin-site-alt3', 'drumstick', 'buddicons-community', 'superhero', 'smiley', 'flag',
-			'lightbulb', 'shield', 'lock', 'tag', 'cart', 'gift', 'products', 'archive', 'portfolio', 'clock',
+			'cloud', 'admin-site-alt3', 'drumstick', 'buddicons-community', 'superhero', 'smiley', 'flag',
+			'lightbulb', 'shield', 'lock', 'tag', 'cart', 'products', 'archive', 'portfolio', 'clock',
 			'calendar-alt', 'location', 'admin-home', 'car', 'airplane', 'yes', 'no', 'plus', 'minus', 'marker',
 			'warning', 'info', 'thumbs-up', 'thumbs-down', 'universal-access', 'visibility', 'image-filter',
 			'art', 'admin-appearance', 'color-picker', 'format-image', 'camera', 'video-alt3', 'microphone',

@@ -33,6 +33,13 @@ final class Saito_Swatches_Product {
 	private static $template_depth = 0;
 
 	/**
+	 * Products whose swatches are already printed in the grid being rendered (product ID => true).
+	 *
+	 * @var array
+	 */
+	private static $printed = array();
+
+	/**
 	 * Blocks that repeat their inner blocks for each product of a grid.
 	 *
 	 * @return string[]
@@ -50,6 +57,7 @@ final class Saito_Swatches_Product {
 	public static function enter_template_block( $parsed ) {
 		if ( ! empty( $parsed['blockName'] ) && in_array( $parsed['blockName'], self::template_blocks(), true ) ) {
 			++self::$template_depth;
+			self::$printed = array();
 		}
 		return $parsed;
 	}
@@ -753,6 +761,7 @@ final class Saito_Swatches_Product {
 	public static function render_block_swatches( $content, $parsed, $block = null ) {
 		if ( ! empty( $parsed['blockName'] ) && in_array( $parsed['blockName'], self::template_blocks(), true ) ) {
 			self::$template_depth = max( 0, self::$template_depth - 1 ); // The grid template has finished.
+			self::$printed        = array();
 			return $content;
 		}
 		$s = Saito_Swatches_Settings::get();
@@ -827,6 +836,10 @@ final class Saito_Swatches_Product {
 		if ( empty( $s['enabled'] ) || empty( $s['loop_swatches'] ) || ! $product instanceof WC_Product || ! $product->is_type( 'variable' ) ) {
 			return;
 		}
+		// Shop page of a block theme: WooCommerce also runs the classic loop hooks inside the block grid.
+		if ( self::$template_depth > 0 && isset( self::$printed[ $product->get_id() ] ) ) {
+			return;
+		}
 
 		foreach ( $product->get_variation_attributes() as $attribute => $options ) {
 			$data = self::build( $product, $attribute, (array) $options );
@@ -867,6 +880,7 @@ final class Saito_Swatches_Product {
 			}
 			$out .= '</div>';
 
+			self::$printed[ $product->get_id() ] = true;
 			echo wp_kses_post( $out );
 			return; // One attribute per product card.
 		}

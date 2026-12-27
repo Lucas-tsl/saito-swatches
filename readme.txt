@@ -4,7 +4,7 @@ Tags: woocommerce, variation swatches, swatches, product variations, unit price
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,10 @@ Yes. The plugin is fully translatable and ships with a French translation.
 7. Swatches and unit prices on the shop page.
 
 == Changelog ==
+
+= 1.4.2 =
+* Fix: swatches were shown twice on the shop page of block themes.
+* Fix: the "sun" and "gift" icons, which do not exist in WordPress and stayed empty, are removed from the list.
 
 = 1.4.1 =
 * New look: the Saito icon and logo are now green.
