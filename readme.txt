@@ -4,7 +4,7 @@ Tags: woocommerce, variation swatches, swatches, product variations, unit price
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,14 @@ Yes. The plugin is fully translatable and ships with a French translation.
 
 == Changelog ==
 
+= 1.4.1 =
+* New look: the Saito icon and logo are now green.
+* The shared Saito menu lists Saito AI Disclosure.
+* The Tools page of the Saito menu (additional CSS and JavaScript) is removed,
+  following the WordPress.org guidelines. Saved CSS moves to the additional CSS
+  of WordPress; saved JavaScript is no longer added to the site and is shown in
+  an admin notice so that it can be copied elsewhere.
+
 = 1.4.0 =
 * Shop page swatches now also appear in product grids built with blocks (Product Collection, block themes), after the price, the name or the image.
 * Clearer hierarchy inside swatches: value name, lighter subtitle, price set apart.
@@ -135,6 +143,9 @@ Yes. The plugin is fully translatable and ships with a French translation.
 * First public release.
 
 == Upgrade Notice ==
+
+= 1.4.1 =
+The Tools page of the Saito menu is removed: saved CSS moves to the additional CSS of WordPress, saved JavaScript is no longer added to the site.
 
 = 1.4.0 =
 Shop swatches in block product grids, typography settings.
