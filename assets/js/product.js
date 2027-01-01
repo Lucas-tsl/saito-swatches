@@ -123,7 +123,7 @@
 		if (!source) {
 			return;
 		}
-		var name = $.trim($select.find('option:selected').text());
+		var name = $select.find('option:selected').text().trim();
 		if (!window.confirm(String(i18n.copyConfirm || '').replace('%s', name))) {
 			return;
 		}
