@@ -159,7 +159,7 @@
 				return;
 			}
 			var html = tpl.innerHTML.replace(/__N__/g, 'n' + termCounter++);
-			var $row = $($.parseHTML('<table><tbody>' + $.trim(html) + '</tbody></table>')).find('tr').first();
+			var $row = $($.parseHTML('<table><tbody>' + html.trim() + '</tbody></table>')).find('tr').first();
 			$card.find('.saito-tv-body').append($row);
 			initTermColors($row);
 			$row.find('input[type="text"]').first().trigger('focus');
@@ -215,13 +215,13 @@
 			var items = [];
 			$attr.find('.saito-tv').each(function () {
 				var $row = $(this);
-				var name = $.trim($row.find('.saito-tv__name strong').text()) || $.trim($row.find('.saito-tv__name input').val());
+				var name = $row.find('.saito-tv__name strong').text().trim() || String($row.find('.saito-tv__name input').val() || '').trim();
 				if (!name) {
 					return;
 				}
 				items.push({
-					label: $.trim($row.find('.saito-tv__label').val()) || name,
-					subtitle: $.trim($row.find('.saito-tv__subtitle').val()),
+					label: String($row.find('.saito-tv__label').val() || '').trim() || name,
+					subtitle: String($row.find('.saito-tv__subtitle').val() || '').trim(),
 					image: $row.find('.saito-tv__thumb img').attr('src') || '',
 					color: $row.find('.saito-tv__color').val() || '',
 					icon: $row.find('.saito-tv__icon').val() || ''
