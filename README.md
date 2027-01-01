@@ -1,3 +1,5 @@
+![Saito Swatches](.wordpress-org/assets/banner-1544x500.png)
+
 # Saito Swatches
 
 Plugin WordPress / WooCommerce de la famille Saito : remplace les listes déroulantes des produits variables par des swatches cliquables (image, couleur, icône, bouton, image de la variation), réglables pour toute la boutique ou produit par produit, sans surcharger de template WooCommerce.
