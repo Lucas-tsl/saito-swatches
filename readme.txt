@@ -1,10 +1,11 @@
 === Saito Swatches ===
 Contributors: lucastsl
+Donate link: https://buymeacoffee.com/lucastsl
 Tags: woocommerce, variation swatches, swatches, product variations, unit price
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.3
+Stable tag: 1.4.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +103,9 @@ Yes. The plugin is fully translatable and ships with a French translation.
 7. Swatches and unit prices on the shop page.
 
 == Changelog ==
+
+= 1.4.4 =
+* New "Buy me a coffee" link next to the plugin on the Plugins screen, for those who want to support its development.
 
 = 1.4.3 =
 * New Saito look: new logo, new menu icon, and green accents in the Saito dashboard.
